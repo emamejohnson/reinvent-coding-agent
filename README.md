@@ -99,3 +99,47 @@ Use the slash command:
 ```
 
 The bot will respond with the PR link when done.
+
+## Contributing
+
+We welcome contributions to improve this project! Here's how you can help:
+
+### Getting Started
+
+1. Fork the repository
+2. Clone your fork: `git clone https://github.com/your-username/reinvent-agents-workshop-starter.git`
+3. Create a new branch: `git checkout -b feature/your-feature-name`
+4. Install dependencies: `pnpm install`
+5. Set up your environment variables (see [Environment Variables](#environment-variables) section)
+6. Start the development server: `vercel dev`
+
+### Making Changes
+
+1. Make your changes in your feature branch
+2. Test your changes thoroughly
+3. Ensure your code follows the existing style
+4. Add or update tests if necessary
+5. Update documentation if needed
+
+### Submitting Changes
+
+1. Commit your changes: `git commit -m "Add your descriptive commit message"`
+2. Push to your branch: `git push origin feature/your-feature-name`
+3. Open a Pull Request with:
+   - A clear title and description
+   - Any relevant issue numbers
+   - Screenshots or examples if applicable
+
+### Code of Conduct
+
+Please be respectful and constructive in all interactions. We're here to build something great together!
+
+### Issues
+
+- Report bugs using GitHub Issues
+- Request features using GitHub Issues
+- Check existing issues before creating new ones
+
+### Questions?
+
+Feel free to open an issue for questions or join the discussion in existing issues.
